@@ -1,5 +1,4 @@
-
-const API_BASE_URL = "http://localhost:8080/api/tts";
+const API_BASE_URL = "https://text-to-speech-6usy.onrender.com/api/tts";
 
 export async function getVoices(gender) {
   const response = await fetch(
