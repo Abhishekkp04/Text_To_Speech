@@ -16,7 +16,10 @@ import org.springframework.web.bind.annotation.CrossOrigin;
 import com.tts.dto.TextToSpeechRequest;
 import com.tts.service.ElevenLabsService;
 
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+    "http://localhost:5173",
+    "https://your-vercel-domain.vercel.app"
+})
 @RestController
 @RequestMapping("/api/tts")
 public class TextToSpeechController {
