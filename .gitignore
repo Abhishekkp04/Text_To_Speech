@@ -1,0 +1,29 @@
+
+# Node.js
+**/node_modules/
+**/dist/
+
+# Java / Maven / Gradle
+**/target/
+**/build/
+**/.gradle/
+
+# IDE files
+**/.classpath
+**/.project
+**/.settings/
+.idea/
+.vscode/
+
+# Environment files and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Private keys
+*.pem
+*.key
