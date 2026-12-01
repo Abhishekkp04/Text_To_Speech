@@ -18,7 +18,7 @@ import com.tts.service.ElevenLabsService;
 
 @CrossOrigin(origins = {
     "http://localhost:5173",
-    "https://your-vercel-domain.vercel.app"
+    "https://text-to-speech-tau-drab.vercel.app"
 })
 @RestController
 @RequestMapping("/api/tts")
